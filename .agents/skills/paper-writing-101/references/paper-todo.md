@@ -1,0 +1,45 @@
+# Paper to-do
+
+Copy this template into the paper workspace as `PAPER-TODO.md`. Use the current draft version in the checklist even if the manuscript is uncommitted. A filename and content digest, or a revision identifier covering all relevant files, works. Keep reports, excerpts, and working notes private.
+
+- Venue and track
+- Manuscript and latest export
+- Draft version
+- Next action
+- Blocked on
+
+## Checklist
+
+If a task does not apply, mark it N/A and record the reason.
+
+- [ ] Sync the checkout or identify the supplied snapshot.
+- [ ] Record venue format, limits, anonymity, and disclosure rules.
+- [ ] Confirm research intent, contribution, evidence, and limits with the author.
+- [ ] Review relevant papers, download available PDFs, and verify citations.
+- [ ] Draft and compile in the venue format.
+- [ ] Edit the prose with Stop Slop and verify scientific meaning.
+- [ ] Produce required figures with figures4papers and inspect the export.
+- [ ] Remove internal workflow text and inaccessible file references.
+- [ ] Run the independent review loop and verify accepted fixes.
+- [ ] Obtain and map the author's Turnitin-checked PDF.
+- [ ] Resolve report findings and verify any rewritten passages in context.
+- [ ] Rerender, verify the final paper, and deliver submission files.
+
+## Review rounds
+
+Start a new entry for each reviewed draft. Keep past entries when a task reopens. Use `pending`, `blocked`, `open`, `verified`, or `dismissed` as applicable.
+
+### Round <number>
+
+- Draft version and reviewer
+- Outcome and next action
+
+| Finding and manuscript location | Blocking? | Proposed correction or reason to dismiss | Status and verification |
+| --- | --- | --- | --- |
+
+## Turnitin follow-up
+
+Record the report's draft version and report type. Log each affected section and decision without storing unnecessary copies of the text.
+
+| Report page and manuscript location | Finding | Decision | Meaning and attribution check |
+| --- | --- | --- | --- |
