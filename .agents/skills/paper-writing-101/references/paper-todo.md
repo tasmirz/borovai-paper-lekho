@@ -17,9 +17,11 @@ If a task does not apply, mark it N/A and record the reason.
 - [ ] Confirm research intent, contribution, evidence, and limits with the author.
 - [ ] Review relevant papers, download available PDFs, and verify citations.
 - [ ] Draft and compile in the venue format.
+- [ ] For systems work, explain components, interfaces, representative data flow, implementation, and evaluation environment. Tie each result to the configuration exercised.
+- [ ] Where applicable, check the worked compiler example, verify the description of proof obligations and deployment checks, and inspect simulator and hardware figures at print size.
 - [ ] Edit the prose with Stop Slop and verify scientific meaning.
 - [ ] Produce required figures with figures4papers and inspect the export.
-- [ ] Remove internal workflow text and inaccessible file references.
+- [ ] Check rendered paper and poster for internal workflow text, checkout identifiers, and inaccessible file references. Keep provenance in working notes or in a venue-required artifact citation or supplement.
 - [ ] Run the independent review loop and verify accepted fixes.
 - [ ] Obtain and map the author's Turnitin-checked PDF.
 - [ ] Resolve report findings and verify any rewritten passages in context.
