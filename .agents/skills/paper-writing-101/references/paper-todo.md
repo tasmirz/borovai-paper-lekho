@@ -33,11 +33,16 @@ Start a new entry for each reviewed draft. Keep past entries when a task reopens
 
 ### Round <number>
 
-- Draft version and reviewer
+- Reviewed source and rendered export versions or digests
+- Reviewer and review scope (paper, poster, or both)
+- Author comments checked and independent blocker verdict
+- Delivered version, changes since review, and verification
 - Outcome and next action
 
 | Finding and manuscript location | Blocking? | Proposed correction or reason to dismiss | Status and verification |
 | --- | --- | --- | --- |
+
+At handoff, record which independent rounds completed and which checks remain open. Record local inspection separately from independent review.
 
 ## Turnitin follow-up
 
