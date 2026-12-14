@@ -13,14 +13,15 @@ Copy this template into the paper workspace as `PAPER-TODO.md`. Use the current 
 If a task does not apply, mark it N/A and record the reason.
 
 - [ ] Sync the checkout or identify the supplied snapshot.
+- [ ] Verify and read Stop Slop and figures4papers (`scientific-figure-making`) before drafting or figure work. Record the installed paths or upstream fallback.
 - [ ] Record venue format, limits, anonymity, and disclosure rules.
 - [ ] Confirm research intent, contribution, evidence, and limits with the author.
 - [ ] Review relevant papers, download available PDFs, and verify citations.
 - [ ] Draft and compile in the venue format.
 - [ ] For systems work, explain components, interfaces, representative data flow, implementation, and evaluation environment. Tie each result to the configuration exercised.
 - [ ] Where applicable, check the worked compiler example, verify the description of proof obligations and deployment checks, and inspect simulator and hardware figures at print size.
-- [ ] Edit the prose with Stop Slop and verify scientific meaning.
-- [ ] Produce required figures with figures4papers and inspect the export.
+- [ ] Apply Stop Slop to the paper and poster. Record examples of edits and verify scientific meaning.
+- [ ] Record the figures4papers reference or example applied to each new or revised scientific plot. Verify the source data, plot settings, and rendered paper and poster at print size. Record provenance and visual checks for screenshots, CAD renders, and diagrams.
 - [ ] Check rendered paper and poster for internal workflow text, checkout identifiers, and inaccessible file references. Keep provenance in working notes or in a venue-required artifact citation or supplement.
 - [ ] Run the independent review loop and verify accepted fixes.
 - [ ] Obtain and map the author's Turnitin-checked PDF.
